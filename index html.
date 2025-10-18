@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi chiquita preciosa 💖</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top left, #ffd1dc, #ffe6f7, #fff0f5);
+      overflow-x: hidden;
+      color: #5b005b;
+      text-align: center;
+    }
+
+    /* Fondo mágico con partículas */
+    .sparkles {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 0;
+    }
+
+    .sparkle {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: rgba(255, 215, 255, 0.9);
+      border-radius: 50%;
+      animation: float 5s linear infinite;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-100vh);
+        opacity: 0;
+      }
+    }
+
+    /* Animación del título */
+    h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+      margin-top: 25vh;
+      opacity: 0;
+      animation: fadeIn 3s forwards;
+    }
+
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+
+    .container {
+      max-width: 700px;
+      margin: 40px auto;
+      background: rgba(255, 255, 255, 0.8);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 0 25px rgba(255, 192, 203, 0.6);
+      opacity: 0;
+      animation: showContent 4s ease forwards;
+      animation-delay: 3s;
+      position: relative;
+      z-index: 1;
+    }
+
+    @keyframes showContent {
+      to { opacity: 1; transform: translateY(0); }
+      from { opacity: 0; transform: translateY(30px); }
+    }
+
+    .signature {
+      margin-top: 30px;
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.8em;
+      color: #a60075;
+    }
+
+    .final {
+      margin-top: 40px;
+      font-weight: 600;
+      font-size: 1.1em;
+      color: #a10060;
+    }
+  </style>
+</head>
+<body>
+  <div class="sparkles"></div>
+
+  <h1>Mi chiquita preciosa 💖</h1>
+
+  <div class="container">
+    <p>
+      Desde aquel <b>08/07/2025</b>, mi vida cambió por completo.  
+      No hay día en el que no piense en ti, en tu voz, en cómo me dices  
+      <b>“mi niño”</b> con esa ternura que me derrite.  
+    </p>
+
+    <p>
+      Amo cuando hablas de mis <b>ojos claros</b>, cuando me miras y sonríes  
+      como si el mundo se detuviera solo un instante.  
+      Y claro, cuando te digo <b>mi nalgonaa</b> y te ríes con esa risa hermosa  
+      que solo tú tienes 💞
+    </p>
+
+    <p>
+      Cada segundo contigo ha sido magia pura.  
+      No necesito nada más que verte feliz, porque tu felicidad  
+      es la mía. Eres mi paz, mi locura bonita, mi razón de todo.  
+    </p>
+
+    <div class="signature">Tu niño peteñito 💌</div>
+
+    <div class="final">
+      Te amo más cada día, mi chiquita preciosa.  
+      Gracias por existir, por ser tú, por ser mía.  
+      Eres mi razón favorita para sonreír ❤️
+    </div>
+  </div>
+
+  <script>
+    // Generar partículas mágicas
+    const sparkles = document.querySelector('.sparkles');
+    for (let i = 0; i < 50; i++) {
+      const s = document.createElement('div');
+      s.classList.add('sparkle');
+      s.style.left = Math.random() * 100 + '%';
+      s.style.top = Math.random() * 100 + '%';
+      s.style.animationDuration = 3 + Math.random() * 5 + 's';
+      s.style.animationDelay = Math.random() * 3 + 's';
+      sparkles.appendChild(s);
+    }
+  </script>
+</body>
+</html>
